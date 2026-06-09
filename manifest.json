@@ -1,0 +1,15 @@
+{
+  "name": "Islamic Education ESP Nusantara",
+  "short_name": "Islamic ESP",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#071712",
+  "theme_color": "#0f4f3a",
+  "icons": [
+    {
+      "src": "assets/logo-islamic-esp.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Islamic Education ESP Nusantara</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="toastHost" class="toast-host"></div>
+
+<section id="landing" class="landing">
+  <div class="landing-bg"></div>
+  <div class="hero-card">
+    <div class="brand-pill">
+      <img src="assets/logo-islamic-esp.svg" alt="Islamic ESP logo">
+      <div>
+        <h1>ISLAMIC EDUCATION ESP NUSANTARA</h1>
+        <p>Secure AI-Assisted ESP Application</p>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="assets/hero-islamic-esp.svg" alt="Islamic Education ESP Nusantara">
+      <div class="stats">
+        <article><strong>6</strong><span>ESP Fields</span></article>
+        <article><strong>6</strong><span>Integrated Skills</span></article>
+        <article><strong>16</strong><span>Week Materials</span></article>
+        <article><strong>34+</strong><span>Province Links</span></article>
+      </div>
+    </div>
+  </div>
+
+  <div class="access-card">
+    <div class="access-title">
+      <img src="assets/logo-islamic-esp.svg" alt="">
+      <div><small>SECURE APPLICATION</small><h2>Role Access Portal</h2></div>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-tab="student">Student</button>
+      <button class="tab" data-tab="lecturer">Lecturer</button>
+      <button class="tab" data-tab="admin">Admin</button>
+    </div>
+
+    <div class="auth-form active" data-form="student">
+      <h3>Student Register / Login</h3>
+      <p>Access Islamic Education ESP materials, assessments, AI Tutor, online rooms, and learning reports.</p>
+      <div class="grid2">
+        <label>Full Name<input id="studentName" placeholder="Full name"></label>
+        <label>Email<input id="studentEmail" type="email" placeholder="student@email.com"></label>
+        <label>Password<input id="studentPassword" type="password" placeholder="Create password"></label>
+        <label>ESP Field<select id="studentDiscipline"></select></label>
+      </div>
+      <button id="studentRegisterBtn" class="btn primary wide">Register Student</button>
+      <div class="separator">OR LOGIN</div>
+      <form id="studentForm" class="grid2">
+        <input id="studentLoginEmail" type="email" placeholder="student@email.com">
+        <input id="studentLoginPassword" type="password" placeholder="Password">
+        <button class="btn gold wide2">Login Student</button>
+      </form>
+    </div>
+
+    <div class="auth-form" data-form="lecturer">
+      <h3>Lecturer Register / Login</h3>
+      <p>Lecturer accounts require administrator approval before course management is available.</p>
+      <div class="grid2">
+        <label>Full Name<input id="lecturerName" placeholder="Lecturer name"></label>
+        <label>Email<input id="lecturerEmail" type="email" placeholder="lecturer@email.com"></label>
+        <label>Password<input id="lecturerPassword" type="password" placeholder="Create password"></label>
+        <label>Expertise<input id="lecturerExpertise" placeholder="Islamic education / da’wah / pedagogy"></label>
+      </div>
+      <button id="lecturerRegisterBtn" class="btn primary wide">Request Lecturer Approval</button>
+      <div class="separator">OR LOGIN</div>
+      <form id="lecturerForm" class="grid2">
+        <input id="lecturerLoginEmail" type="email" placeholder="lecturer@email.com">
+        <input id="lecturerLoginPassword" type="password" placeholder="Password">
+        <button class="btn gold wide2">Login Lecturer</button>
+      </form>
+    </div>
+
+    <div class="auth-form" data-form="admin">
+      <h3>Admin Command Access</h3>
+      <p>Authorized administrator access for users, institutions, curriculum, reports, virtual rooms, and system settings.</p>
+      <form id="adminForm">
+        <label>Admin PIN<input id="adminPin" type="password" placeholder="Admin PIN"></label>
+        <button class="btn primary wide">Admin Login</button>
+      </form>
+    </div>
+
+    <footer class="landing-copy">Copyright Dr. Dewi Hidayati | STAI Diponegoro Tulungagung, Indonesia.</footer>
+  </div>
+</section>
+
+<section id="appShell" class="app hidden">
+  <aside class="sidebar">
+    <div class="side-brand">
+      <img src="assets/logo-islamic-esp.svg" alt="">
+      <h2>ISLAMIC ESP<br>NUSANTARA</h2>
+    </div>
+    <nav id="sideNav" class="side-nav"></nav>
+    <footer class="side-copy">Copyright Dr. Dewi Hidayati | STAI Diponegoro Tulungagung, Indonesia.</footer>
+  </aside>
+  <main class="workspace">
+    <header class="topbar">
+      <div><small id="roleKicker">WORKSPACE</small><h1 id="pageTitle">Dashboard</h1></div>
+      <div class="top-actions">
+        <button class="btn soft" onclick="navigate('forum')">Forum</button>
+        <button class="btn soft" onclick="navigate('chat')">Chat</button>
+        <button class="btn soft" onclick="navigate('helpdesk')">Help Desk</button>
+        <button class="btn soft" onclick="openProfileEditor()">Profile</button>
+        <button class="btn danger" onclick="logout()">Logout</button>
+      </div>
+    </header>
+    <section id="mainView" class="main-view"></section>
+  </main>
+</section>
+
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="modal-close" onclick="closeModal()">×</button><div id="modalBody"></div></div></div>
+<script src="app.js"></script>
+</body>
+</html>

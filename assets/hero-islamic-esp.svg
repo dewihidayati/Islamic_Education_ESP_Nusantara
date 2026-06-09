@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 950">
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1d0707"/><stop offset=".45" stop-color="#0d3428"/><stop offset="1" stop-color="#060706"/></linearGradient>
+<radialGradient id="glow" cx=".52" cy=".38" r=".5"><stop stop-color="#fff7cf" stop-opacity=".92"/><stop offset=".35" stop-color="#d4af37" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" x2="1"><stop stop-color="#fff2a6"/><stop offset=".5" stop-color="#d4af37"/><stop offset="1" stop-color="#80590b"/></linearGradient>
+<filter id="shadow"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#000" flood-opacity=".38"/></filter>
+</defs>
+<rect width="1600" height="950" fill="url(#bg)"/>
+<circle cx="820" cy="345" r="410" fill="url(#glow)"/>
+<path d="M0 500c230-100 350-60 520-5 220 70 390 72 615-8 185-65 310-54 465 18v125c-185-92-318-102-520-30-225 80-410 66-623-2-177-56-288-70-457 14z" fill="#f7f2df" opacity=".82"/>
+<path d="M0 455c235-120 330-92 500-35 220 76 410 82 645-15 194-80 325-63 455 18v88c-180-75-306-83-502-13-230 82-414 70-637-8-176-62-300-83-461 13z" fill="#8b0000" opacity=".82"/>
+<g filter="url(#shadow)">
+<path d="M815 125c-105 110-158 213-158 309h316c0-96-53-199-158-309Z" fill="#0b3b2d" stroke="url(#gold)" stroke-width="28" stroke-linejoin="round"/>
+<path d="M498 490c94-86 199-129 317-129s223 43 317 129c-104-29-210-43-317-43s-213 14-317 43Z" fill="none" stroke="url(#gold)" stroke-width="34" stroke-linecap="round"/>
+<path d="M420 575h790v72H420z" fill="url(#gold)" rx="16"/>
+<path d="M485 647h660v54H485z" fill="#fff1b2" opacity=".9"/>
+<circle cx="815" cy="230" r="30" fill="#fff0a8"/>
+</g>
+<g opacity=".2" fill="none" stroke="#fff2a6">
+<circle cx="815" cy="350" r="245"/><circle cx="815" cy="350" r="310"/><path d="M505 350h620M815 40v620M598 133l435 435M1032 133L598 568"/>
+</g>
+<g fill="#d4af37" opacity=".72">
+<circle cx="145" cy="130" r="6"/><circle cx="225" cy="300" r="4"/><circle cx="1388" cy="160" r="6"/><circle cx="1320" cy="710" r="5"/><circle cx="960" cy="85" r="4"/><circle cx="1130" cy="815" r="6"/><circle cx="340" cy="800" r="5"/>
+</g>
+<text x="800" y="780" text-anchor="middle" font-family="Georgia,serif" font-size="68" font-weight="700" fill="#fff6d6">ISLAMIC EDUCATION ESP NUSANTARA</text>
+<text x="800" y="832" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#f2ddb2">English for Islamic Education, Pedagogy, Scholarship, Da’wah, Leadership, and Digital Learning</text>
+</svg>
